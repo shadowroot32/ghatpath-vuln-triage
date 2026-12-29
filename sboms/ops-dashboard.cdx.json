@@ -1,0 +1,333 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:eadcc8a4-35b1-4083-a3bb-7dbc33e43a8d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T10:00:00Z",
+    "tools": [
+      {
+        "name": "sbom-export (fictional)",
+        "version": "0.7"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "app:ops-dashboard",
+      "name": "ops-dashboard",
+      "version": "2.3.1"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "c018",
+      "name": "bel-sms",
+      "version": "4.1.0",
+      "purl": "pkg:jsreg/bel-sms@4.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c026",
+      "name": "jum-gzip",
+      "version": "2.6.1",
+      "purl": "pkg:jsreg/jum-gzip@2.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c002",
+      "name": "tup-jwt",
+      "version": "2.2.1",
+      "purl": "pkg:jsreg/tup-jwt@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c031",
+      "name": "eko-i18n",
+      "version": "3.1.2",
+      "purl": "pkg:jsreg/eko-i18n@3.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c040",
+      "name": "zen-mime",
+      "version": "2.2.1",
+      "purl": "pkg:jsreg/zen-mime@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c024",
+      "name": "tal-form",
+      "version": "1.1.4",
+      "purl": "pkg:jsreg/tal-form@1.1.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c011",
+      "name": "eko-diff",
+      "version": "2.2.1",
+      "purl": "pkg:jsreg/eko-diff@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c003",
+      "name": "dex-template",
+      "version": "4.0.2",
+      "purl": "pkg:jsreg/dex-template@4.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c041",
+      "name": "rav-diff",
+      "version": "0.1.7",
+      "purl": "pkg:jsreg/rav-diff@0.1.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c022",
+      "name": "ira-md",
+      "version": "0.1.4",
+      "purl": "pkg:jsreg/ira-md@0.1.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c001",
+      "name": "tup-cache",
+      "version": "2.1.0+build.77",
+      "purl": "pkg:jsreg/tup-cache@2.1.0+build.77"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c010",
+      "name": "sim-socket",
+      "version": "1.2.2",
+      "purl": "pkg:jsreg/sim-socket@1.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c042",
+      "name": "bel-csv",
+      "version": "1.1.0",
+      "purl": "pkg:jsreg/bel-csv@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c005",
+      "name": "hob-mail",
+      "version": "1.1.0",
+      "purl": "pkg:jsreg/hob-mail@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c017",
+      "name": "gol-json",
+      "version": "3.7.0",
+      "purl": "pkg:jsreg/gol-json@3.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c008",
+      "name": "zor-zip",
+      "version": "1.0.4",
+      "purl": "pkg:jsreg/zor-zip@1.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c034",
+      "name": "vel-pdf",
+      "version": "4.1.1",
+      "purl": "pkg:jsreg/vel-pdf@4.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c027",
+      "name": "ira-retry",
+      "version": "1.7.7",
+      "purl": "pkg:jsreg/ira-retry@1.7.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c023",
+      "name": "bha-time",
+      "version": "0.6.4",
+      "purl": "pkg:jsreg/bha-time@0.6.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c021",
+      "name": "hal-img",
+      "version": "4.0.1",
+      "purl": "pkg:jsreg/hal-img@4.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c038",
+      "name": "dho-color",
+      "version": "3.3.13",
+      "purl": "pkg:jsreg/dho-color@3.3.13"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c007",
+      "name": "quil-orm",
+      "version": "0.8.0",
+      "purl": "pkg:jsreg/quil-orm@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c025",
+      "name": "bha-crypt",
+      "version": "1.0.0",
+      "purl": "pkg:jsreg/bha-crypt@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c037",
+      "name": "vel-xml",
+      "version": "0.4.3",
+      "purl": "pkg:jsreg/vel-xml@0.4.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c015",
+      "name": "bha-pdf",
+      "version": "4.0.1",
+      "purl": "pkg:jsreg/bha-pdf@4.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c029",
+      "name": "rav-qr",
+      "version": "1.1.3",
+      "purl": "pkg:jsreg/rav-qr@1.1.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c033",
+      "name": "ira-qr",
+      "version": "4.2.2",
+      "purl": "pkg:jsreg/ira-qr@4.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c020",
+      "name": "zen-socket",
+      "version": "3.5.3",
+      "purl": "pkg:jsreg/zen-socket@3.5.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c009",
+      "name": "mor-uuid",
+      "purl": "pkg:jsreg/mor-uuid"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c039",
+      "name": "hal-retry",
+      "version": "2.4.3",
+      "purl": "pkg:jsreg/hal-retry@2.4.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c900",
+      "group": "@ghatpath",
+      "name": "seat-map",
+      "version": "0.8.2",
+      "purl": "pkg:jsreg/%40ghatpath/seat-map@0.8.2",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "c019",
+          "name": "tal-csv",
+          "version": "5.0.6",
+          "purl": "pkg:jsreg/tal-csv@5.0.6"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c030",
+          "name": "bha-uuid",
+          "version": "3.7.1",
+          "purl": "pkg:jsreg/bha-uuid@3.7.1"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c035",
+          "name": "fir-event",
+          "version": "0.2.4",
+          "purl": "pkg:jsreg/fir-event@0.2.4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "c012",
+      "name": "gol-parse",
+      "version": "2.3.4",
+      "purl": "pkg:jsreg/gol-parse@2.3.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c028",
+      "name": "eko-tmpl",
+      "version": "2.0.1",
+      "purl": "pkg:jsreg/eko-tmpl@2.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c014",
+      "name": "dap-json",
+      "version": "3.5.4",
+      "purl": "pkg:jsreg/dap-json@3.5.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c006",
+      "name": "orv-form",
+      "version": "1.3.0",
+      "purl": "pkg:jsreg/orv-form@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c036",
+      "name": "eko-mail",
+      "version": "2.7.0",
+      "purl": "pkg:jsreg/eko-mail@2.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c032",
+      "name": "nar-md",
+      "version": "2.0.0",
+      "purl": "pkg:jsreg/nar-md@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c004",
+      "name": "gar-http",
+      "version": "3.2.0",
+      "purl": "pkg:jsreg/gar-http@3.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c043",
+      "name": "gol-queue",
+      "version": "2.4.2",
+      "purl": "pkg:jsreg/gol-queue@2.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c016",
+      "name": "yam-http",
+      "version": "4.0.2",
+      "purl": "pkg:jsreg/yam-http@4.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c013",
+      "name": "dho-pdf",
+      "version": "3.4.2",
+      "purl": "pkg:jsreg/dho-pdf@3.4.2"
+    }
+  ]
+}

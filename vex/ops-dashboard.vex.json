@@ -1,0 +1,45 @@
+{
+  "@context": "openvex-style v0.2 (simplified for Torodo)",
+  "@id": "vex:ghatpath:ops-dashboard:2026-11",
+  "author": "Booking platform development partner (fictional)",
+  "timestamp": "2026-11-26T12:00:00Z",
+  "version": 3,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "SEC-2026-060"
+      },
+      "products": [
+        {
+          "@id": "app:ops-dashboard",
+          "subcomponents": [
+            {
+              "@id": "pkg:jsreg/orv-form@1.3.0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "inline_mitigations_already_exist",
+      "impact_statement": "All form models use an explicit allow-list of fields."
+    },
+    {
+      "vulnerability": {
+        "name": "OPA-2026-0117"
+      },
+      "products": [
+        {
+          "@id": "app:ops-dashboard",
+          "subcomponents": [
+            {
+              "@id": "pkg:jsreg/quil-orm@0.7.5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "Raw filters were not used in release 2.2."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+ticket_id,app,component,advisory_id,status,opened_on,exception_until,owner_team,notes
+VUL-1001,booking-web,kav-parse,OPA-2026-0102,open,2026-11-02,,Web team,Waiting for the web team
+VUL-1002,booking-api,kav-pdf,OPA-2026-0203,open,2026-10-12,,Platform team,
+VUL-1003,kiosk-firmware,fenlib-c,OPA-2026-0306,fixed,2026-08-03,,Depot systems team,Fixed in image 2026.09
+VUL-1004,ops-dashboard,gar-http,SEC-2026-044,open,2026-11-20,,Platform team,Raised from the vendor bulletin
+VUL-1005,booking-web,pol-upload,OPA-2026-0107,risk_accepted,2026-09-14,2027-01-31,Web team,Upload size limited at the proxy; signed by the CTO
+VUL-1006,depot-sync,vash-crypt,OPA-2026-0202,risk_accepted,2026-08-20,2026-11-15,Depot systems team,Temporary exception until the November release
+VUL-1007,booking-web,jin-queue,OPA-2026-0112,open,2026-09-25,,Web team,
+VUL-1008,booking-web,nim-img,OPA-2026-0114,open,2026-11-10,,Web team,Dev partner says not affected
+VUL-1009,booking-api,sab-json,OPA-2026-0209,open,2026-09-01,,Platform team,
+VUL-1010,ops-dashboard,pex-chart,OPA-2026-0120,open,2026-07-07,,Platform team,
+VUL-1011,booking-web,nar-auth,OPA-2026-0418,open,2026-08-25,,Web team,
+VUL-1012,kiosk-firmware,jum-json,OPA-2026-0662,open,2026-10-04,,Depot systems team,
+VUL-1013,payments-adapter,nargzip,OPA-2026-0574,open,2026-08-21,,Payments team,
+VUL-1014,booking-web,gol-queue,OPA-2026-0498,open,2026-08-02,,Web team,
+VUL-1015,payments-adapter,abo-md,OPA-2026-0573,open,2026-10-21,,Payments team,
+VUL-1016,payments-adapter,tal-retry,OPA-2026-0572,open,2026-10-03,,Payments team,
+VUL-1017,payments-adapter,dap-md,OPA-2026-0594,open,2026-08-20,,Payments team,
+VUL-1018,kiosk-firmware,pal-uuid,OPA-2026-0719,risk_accepted,2026-08-08,2027-01-28,Depot systems team,
+VUL-1019,payments-adapter,daplog,OPA-2026-0622,risk_accepted,2026-10-14,2027-02-28,Payments team,
+VUL-1020,kiosk-firmware,libvashtls,OPA-2026-0301,fixed,2026-06-02,,Depot systems team,Moved to epoch 1 build

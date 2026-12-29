@@ -1,0 +1,7 @@
+app,description,owner_team,exposure,criticality,sbom_file
+booking-web,"Public booking website (seat maps, checkout)",Web team,internet,mission-critical,sboms/booking-web.cdx.json
+booking-api,"Booking and fares API used by the website, app and kiosks",Platform team,internet,mission-critical,sboms/booking-api.cdx.json
+payments-adapter,Talks to the payment partner; no public endpoint,Payments team,partner,high,sboms/payments-adapter.cdx.json
+kiosk-firmware,Operating system image of the self-service ticket kiosks,Depot systems team,internal,high,sboms/kiosk-firmware.cdx.json
+depot-sync,Nightly sync between depots and head office,Depot systems team,internal,medium,sboms/depot-sync.cdx.json
+ops-dashboard,Staff dashboard for route and fleet status (VPN only),Platform team,internal,low,sboms/ops-dashboard.cdx.json

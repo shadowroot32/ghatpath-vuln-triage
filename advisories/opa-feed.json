@@ -1,0 +1,6660 @@
+{
+ "feed": "Open Package Advisories (fictional)",
+ "generated": "2026-11-30T23:00:00Z",
+ "advisories": [
+  {
+   "id": "OPA-2026-0436",
+   "summary": "Integer overflow in dho-fmt",
+   "aliases": [],
+   "published": "2026-06-11T00:00:00Z",
+   "modified": "2026-06-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "dho-fmt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.0.0-rc.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0703",
+   "summary": "Path traversal in libbeldiff",
+   "aliases": [],
+   "published": "2026-10-14T00:00:00Z",
+   "modified": "2026-09-19T00:00:00Z",
+   "withdrawn": "2026-09-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libbeldiff"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.5.10-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0120",
+   "summary": "Cross-site scripting in pex-chart tooltips",
+   "aliases": [],
+   "published": "2026-06-10T00:00:00Z",
+   "modified": "2026-06-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "pex-chart"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.0.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0637",
+   "summary": "Header injection in abo-md",
+   "aliases": [],
+   "published": "2026-10-14T00:00:00Z",
+   "modified": "2026-10-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "abo-md"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.2.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0103",
+   "summary": "Cross-site scripting in mel-fmt HTML output",
+   "aliases": [],
+   "published": "2026-10-05T00:00:00Z",
+   "modified": "2026-10-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "mel-fmt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.10.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0546",
+   "summary": "Path traversal in bha-crypt",
+   "aliases": [],
+   "published": "2026-03-15T00:00:00Z",
+   "modified": "2026-03-15T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-crypt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.3.4"
+        },
+        {
+         "fixed": "1.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0482",
+   "summary": "Path traversal in vel-json",
+   "aliases": [],
+   "published": "2026-11-24T00:00:00Z",
+   "modified": "2026-11-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "vel-json"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0598",
+   "summary": "Header injection in nar-mail",
+   "aliases": [],
+   "published": "2026-10-06T00:00:00Z",
+   "modified": "2026-10-06T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "nar-mail"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.6.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0655",
+   "summary": "Regular expression denial of service in vel-zip",
+   "aliases": [],
+   "published": "2026-11-15T00:00:00Z",
+   "modified": "2026-11-15T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vel-zip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.0.2"
+        },
+        {
+         "fixed": "0.1.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0490",
+   "summary": "Regular expression denial of service in ira-pdf",
+   "aliases": [],
+   "published": "2026-07-09T00:00:00Z",
+   "modified": "2026-07-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.5.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0721",
+   "summary": "Command injection in zen-gzip",
+   "aliases": [],
+   "published": "2026-08-11T00:00:00Z",
+   "modified": "2026-08-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "zen-gzip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.4.2-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0498",
+   "summary": "Unsafe deserialisation in gol-queue",
+   "aliases": [],
+   "published": "2026-08-05T00:00:00Z",
+   "modified": "2026-08-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "gol-queue"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.3.3"
+        },
+        {
+         "fixed": "2.4.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0102",
+   "summary": "Prototype pollution in kav-parse leads to remote code execution",
+   "aliases": [],
+   "published": "2026-08-10T00:00:00Z",
+   "modified": "2026-08-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "kav-parse"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.0.0"
+        },
+        {
+         "fixed": "2.4.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0426",
+   "summary": "Timing side channel in ira-crypt",
+   "aliases": [],
+   "published": "2026-09-17T00:00:00Z",
+   "modified": "2026-09-17T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-crypt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.2.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0678",
+   "summary": "Improper certificate validation in libhali18n",
+   "aliases": [],
+   "published": "2026-01-10T00:00:00Z",
+   "modified": "2026-01-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libhali18n"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "1.21.2-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0551",
+   "summary": "Cross-site scripting in eko-xml",
+   "aliases": [],
+   "published": "2026-08-04T00:00:00Z",
+   "modified": "2026-08-04T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "eko-xml"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.4.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0735",
+   "summary": "Path traversal in cha-mail",
+   "aliases": [],
+   "published": "2026-09-02T00:00:00Z",
+   "modified": "2026-09-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "cha-mail"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "7.23.2-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0683",
+   "summary": "Unsafe deserialisation in libiramail",
+   "aliases": [],
+   "published": "2026-05-27T00:00:00Z",
+   "modified": "2026-05-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libiramail"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "6.1.1-1+deb12u1"
+        },
+        {
+         "fixed": "6.1.1-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0476",
+   "summary": "Use after free in vel-json",
+   "aliases": [],
+   "published": "2026-03-13T00:00:00Z",
+   "modified": "2026-03-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "vel-json"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "3.0.0-beta.1"
+        },
+        {
+         "fixed": "3.0.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0117",
+   "summary": "SQL injection in quil-orm raw filters",
+   "aliases": [],
+   "published": "2026-03-17T00:00:00Z",
+   "modified": "2026-03-17T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "quil-orm"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.8.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0622",
+   "summary": "Path traversal in daplog",
+   "aliases": [],
+   "published": "2026-09-01T00:00:00Z",
+   "modified": "2026-09-01T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "daplog"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "0.12.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0106",
+   "summary": "Template injection in dex-template 4.0.1 and 4.0.2",
+   "aliases": [],
+   "published": "2026-09-19T00:00:00Z",
+   "modified": "2026-09-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "dex-template"
+     },
+     "versions": [
+      "4.0.1",
+      "4.0.2"
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0423",
+   "summary": "Command injection in ira-pdf",
+   "aliases": [
+    "SEC-2026-105"
+   ],
+   "published": "2026-10-16T00:00:00Z",
+   "modified": "2026-10-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.4.0"
+        },
+        {
+         "fixed": "2.5.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0600",
+   "summary": "Unsafe deserialisation in bha-http",
+   "aliases": [],
+   "published": "2026-08-04T00:00:00Z",
+   "modified": "2026-08-04T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "bha-http"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "3.3.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0478",
+   "summary": "Integer overflow in vel-xml",
+   "aliases": [],
+   "published": "2026-11-18T00:00:00Z",
+   "modified": "2026-11-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "vel-xml"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.4.1"
+        },
+        {
+         "fixed": "0.4.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0658",
+   "summary": "Unsafe deserialisation in libbhatime",
+   "aliases": [],
+   "published": "2026-06-09T00:00:00Z",
+   "modified": "2026-06-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libbhatime"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "3.8.5-1"
+        },
+        {
+         "fixed": "3.10.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0556",
+   "summary": "Integer overflow in firjson",
+   "aliases": [],
+   "published": "2026-08-03T00:00:00Z",
+   "modified": "2026-08-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "firjson"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.14.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0696",
+   "summary": "Open redirect in libmunglob",
+   "aliases": [],
+   "published": "2026-10-09T00:00:00Z",
+   "modified": "2026-10-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libmunglob"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "8.30.0-5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0727",
+   "summary": "Cross-site scripting in ira-tmpl",
+   "aliases": [],
+   "published": "2026-05-26T00:00:00Z",
+   "modified": "2026-05-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "ira-tmpl"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "4.10.10-1"
+        },
+        {
+         "fixed": "4.10.13-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0777",
+   "summary": "XML external entity expansion in bel-auth",
+   "aliases": [],
+   "published": "2026-10-21T00:00:00Z",
+   "modified": "2026-10-21T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "bel-auth"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.22.3-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0560",
+   "summary": "XML external entity expansion in abo-mime",
+   "aliases": [],
+   "published": "2026-09-26T00:00:00Z",
+   "modified": "2026-09-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "abo-mime"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.10.0"
+        },
+        {
+         "fixed": "0.13.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0761",
+   "summary": "Improper certificate validation in libnarsms",
+   "aliases": [],
+   "published": "2026-03-13T00:00:00Z",
+   "modified": "2026-03-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libnarsms"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.17.4-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0606",
+   "summary": "Use after free in belqueue",
+   "aliases": [],
+   "published": "2026-02-01T00:00:00Z",
+   "modified": "2026-02-01T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "belqueue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.10.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0470",
+   "summary": "XML external entity expansion in ira-crypt",
+   "aliases": [
+    "SEC-2026-109"
+   ],
+   "published": "2026-03-14T00:00:00Z",
+   "modified": "2026-03-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-crypt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.2.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0500",
+   "summary": "Out-of-bounds read in cor-tmpl",
+   "aliases": [],
+   "published": "2026-03-22T00:00:00Z",
+   "modified": "2026-03-22T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "cor-tmpl"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "2.0.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0578",
+   "summary": "Out-of-bounds read in dhoretry",
+   "aliases": [],
+   "published": "2026-10-02T00:00:00Z",
+   "modified": "2026-10-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dhoretry"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.11.3"
+        },
+        {
+         "fixed": "0.12.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0773",
+   "summary": "Regular expression denial of service in dho-sms",
+   "aliases": [],
+   "published": "2026-03-21T00:00:00Z",
+   "modified": "2026-03-21T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "dho-sms"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.7.1-2"
+        },
+        {
+         "fixed": "0.7.4-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0602",
+   "summary": "Server-side request forgery in belqueue",
+   "aliases": [],
+   "published": "2026-11-04T00:00:00Z",
+   "modified": "2026-11-04T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "belqueue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.10.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0427",
+   "summary": "Out-of-bounds read in vel-json",
+   "aliases": [],
+   "published": "2026-04-10T00:00:00Z",
+   "modified": "2026-04-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "vel-json"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.5.1"
+        },
+        {
+         "fixed": "3.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0586",
+   "summary": "Open redirect in yam-gzip",
+   "aliases": [],
+   "published": "2026-05-12T00:00:00Z",
+   "modified": "2026-05-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "yam-gzip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "4.9.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0653",
+   "summary": "Open redirect in narcolor",
+   "aliases": [],
+   "published": "2026-02-13T00:00:00Z",
+   "modified": "2026-02-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "narcolor"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.10.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0757",
+   "summary": "Signature bypass in hal-mime",
+   "aliases": [],
+   "published": "2026-10-07T00:00:00Z",
+   "modified": "2026-10-07T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "hal-mime"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.1.8-3"
+        },
+        {
+         "fixed": "5.2.0-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0763",
+   "summary": "Prototype pollution in hal-event",
+   "aliases": [],
+   "published": "2026-05-08T00:00:00Z",
+   "modified": "2026-05-08T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "hal-event"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0452",
+   "summary": "Improper certificate validation in yam-path",
+   "aliases": [],
+   "published": "2026-07-20T00:00:00Z",
+   "modified": "2026-07-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0770",
+   "summary": "Improper certificate validation in eko-queue",
+   "aliases": [],
+   "published": "2026-07-11T00:00:00Z",
+   "modified": "2026-07-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "eko-queue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "6.18.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0495",
+   "summary": "Prototype pollution in dho-pdf",
+   "aliases": [],
+   "published": "2026-01-05T00:00:00Z",
+   "modified": "2026-01-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "dho-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "3.4.0"
+        },
+        {
+         "fixed": "3.4.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0513",
+   "summary": "Command injection in ira-pdf",
+   "aliases": [],
+   "published": "2026-06-25T00:00:00Z",
+   "modified": "2026-06-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.5.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0563",
+   "summary": "Unsafe deserialisation in gol-xml",
+   "aliases": [],
+   "published": "2026-07-28T00:00:00Z",
+   "modified": "2026-07-28T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "gol-xml"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.2.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0686",
+   "summary": "Unsafe deserialisation in liblaluuid",
+   "aliases": [],
+   "published": "2026-11-05T00:00:00Z",
+   "modified": "2026-11-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "liblaluuid"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.13.0-2"
+        },
+        {
+         "fixed": "5.13.1-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0565",
+   "summary": "Path traversal in tal-sms",
+   "aliases": [],
+   "published": "2026-02-14T00:00:00Z",
+   "modified": "2026-02-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "tal-sms"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0692",
+   "summary": "Out-of-bounds read in libdapqr",
+   "aliases": [],
+   "published": "2026-10-13T00:00:00Z",
+   "modified": "2026-10-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libdapqr"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.18.3-1"
+        },
+        {
+         "fixed": "0.19.0-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0747",
+   "summary": "Improper certificate validation in libchasocket",
+   "aliases": [],
+   "published": "2026-03-08T00:00:00Z",
+   "modified": "2026-03-08T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libchasocket"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.25.0-1"
+        },
+        {
+         "fixed": "5.25.3-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0700",
+   "summary": "Integer overflow in libvelretry",
+   "aliases": [],
+   "published": "2026-01-14T00:00:00Z",
+   "modified": "2026-01-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libvelretry"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "1.23.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0619",
+   "summary": "Header injection in dap-md",
+   "aliases": [],
+   "published": "2026-02-01T00:00:00Z",
+   "modified": "2026-02-01T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dap-md"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.4.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0547",
+   "summary": "Header injection in ira-md",
+   "aliases": [],
+   "published": "2026-07-25T00:00:00Z",
+   "modified": "2026-07-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-md"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.0.6"
+        },
+        {
+         "fixed": "0.1.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0587",
+   "summary": "Header injection in bel-crypt",
+   "aliases": [],
+   "published": "2026-06-16T00:00:00Z",
+   "modified": "2026-06-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "bel-crypt"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.6.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0749",
+   "summary": "Header injection in rav-glob",
+   "aliases": [],
+   "published": "2026-10-09T00:00:00Z",
+   "modified": "2026-10-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "rav-glob"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "8.2.2-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0731",
+   "summary": "Unsafe deserialisation in libchasocket",
+   "aliases": [],
+   "published": "2026-03-24T00:00:00Z",
+   "modified": "2026-03-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libchasocket"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.25.4-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0667",
+   "summary": "Prototype pollution in jum-json",
+   "aliases": [
+    "SEC-2026-110"
+   ],
+   "published": "2026-07-13T00:00:00Z",
+   "modified": "2026-07-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "jum-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "8.1.0-1"
+        },
+        {
+         "fixed": "8.2.0-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0725",
+   "summary": "Command injection in bel-json",
+   "aliases": [],
+   "published": "2026-10-24T00:00:00Z",
+   "modified": "2026-10-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "bel-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "2.8.5-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0657",
+   "summary": "Out-of-bounds read in liboshcookie",
+   "aliases": [],
+   "published": "2026-08-19T00:00:00Z",
+   "modified": "2026-10-12T00:00:00Z",
+   "withdrawn": "2026-10-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "liboshcookie"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.27.1-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0112",
+   "summary": "(withdrawn) Denial of service in jin-queue",
+   "aliases": [],
+   "published": "2026-11-01T00:00:00Z",
+   "modified": "2026-10-02T00:00:00Z",
+   "withdrawn": "2026-10-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "jin-queue"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.0.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0633",
+   "summary": "Unsafe deserialisation in vel-zip",
+   "aliases": [],
+   "published": "2026-04-06T00:00:00Z",
+   "modified": "2026-06-12T00:00:00Z",
+   "withdrawn": "2026-06-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vel-zip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "0.0.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0526",
+   "summary": "Unsafe deserialisation in bha-hub",
+   "aliases": [],
+   "published": "2026-05-24T00:00:00Z",
+   "modified": "2026-05-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-hub"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "4.0.0-beta.1"
+        },
+        {
+         "fixed": "6.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0104",
+   "summary": "Cache key collision in tup-cache",
+   "aliases": [],
+   "published": "2026-08-12T00:00:00Z",
+   "modified": "2026-08-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tup-cache"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.0.0"
+        },
+        {
+         "last_affected": "2.1.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0208",
+   "summary": "Webhook signature not checked in fen-pay",
+   "aliases": [],
+   "published": "2026-03-13T00:00:00Z",
+   "modified": "2026-03-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "fen-pay"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.3.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0205",
+   "summary": "Unsafe load in vash-yaml (JavaScript package)",
+   "aliases": [],
+   "published": "2026-07-22T00:00:00Z",
+   "modified": "2026-07-22T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "vash-yaml"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.4.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0111",
+   "summary": "Header injection in gar-http redirects",
+   "aliases": [
+    "SEC-2026-044"
+   ],
+   "published": "2026-04-02T00:00:00Z",
+   "modified": "2026-04-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "gar-http"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.2.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0101",
+   "summary": "Regular expression denial of service in zor-route path matching",
+   "aliases": [],
+   "published": "2026-02-19T00:00:00Z",
+   "modified": "2026-02-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "zor-route"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.0.0-beta.9"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0424",
+   "summary": "Signature bypass in bha-pdf",
+   "aliases": [],
+   "published": "2026-01-21T00:00:00Z",
+   "modified": "2026-01-21T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.0.0-rc.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0507",
+   "summary": "Prototype pollution in yam-form",
+   "aliases": [],
+   "published": "2026-08-03T00:00:00Z",
+   "modified": "2026-08-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-form"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.0.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0306",
+   "summary": "Buffer overflow in fenlib-c locale loader",
+   "aliases": [],
+   "published": "2026-05-11T00:00:00Z",
+   "modified": "2026-05-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "fenlib-c"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "2.31-1"
+        },
+        {
+         "fixed": "2.31-13+deb11u7"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0780",
+   "summary": "Integer overflow in mun-http",
+   "aliases": [
+    "SEC-2026-101"
+   ],
+   "published": "2026-11-16T00:00:00Z",
+   "modified": "2026-11-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "mun-http"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "3.9.2-2"
+        },
+        {
+         "fixed": "3.9.2-3+deb12u1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0209",
+   "summary": "Deep nesting crash in sab-json",
+   "aliases": [],
+   "published": "2026-09-17T00:00:00Z",
+   "modified": "2026-09-17T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "sab-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.1.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0444",
+   "summary": "Cross-site scripting in ira-pdf",
+   "aliases": [],
+   "published": "2026-11-20T00:00:00Z",
+   "modified": "2026-11-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.5.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0301",
+   "summary": "Timing side channel in libvashtls RSA decryption",
+   "aliases": [],
+   "published": "2026-05-19T00:00:00Z",
+   "modified": "2026-05-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libvashtls"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.6.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0469",
+   "summary": "Timing side channel in ira-pdf",
+   "aliases": [],
+   "published": "2026-07-12T00:00:00Z",
+   "modified": "2026-07-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.5.6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0455",
+   "summary": "Command injection in tal-fmt",
+   "aliases": [],
+   "published": "2026-07-18T00:00:00Z",
+   "modified": "2026-07-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tal-fmt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0483",
+   "summary": "Command injection in nar-diff",
+   "aliases": [],
+   "published": "2026-11-27T00:00:00Z",
+   "modified": "2026-11-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "nar-diff"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "5.0.0-beta.1"
+        },
+        {
+         "fixed": "6.1.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0553",
+   "summary": "Server-side request forgery in tal-fmt",
+   "aliases": [],
+   "published": "2026-06-14T00:00:00Z",
+   "modified": "2026-06-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tal-fmt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.10.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0739",
+   "summary": "Integer overflow in libpalxml",
+   "aliases": [],
+   "published": "2026-05-19T00:00:00Z",
+   "modified": "2026-05-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libpalxml"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "7.6.7-2"
+        },
+        {
+         "fixed": "7.6.7-3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0206",
+   "summary": "Password reset token reuse in tup-auth",
+   "aliases": [],
+   "published": "2026-02-01T00:00:00Z",
+   "modified": "2026-02-01T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "tup-auth"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.9.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0116",
+   "summary": "Authentication bypass in pex-auth session refresh",
+   "aliases": [
+    "SEC-2026-063"
+   ],
+   "published": "2026-09-16T00:00:00Z",
+   "modified": "2026-09-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "pex-auth"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "4.0.0"
+        },
+        {
+         "fixed": "4.1.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0203",
+   "summary": "Code execution via crafted PDF in kav-pdf",
+   "aliases": [],
+   "published": "2026-01-03T00:00:00Z",
+   "modified": "2026-01-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "kav-pdf"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "3.0"
+        },
+        {
+         "fixed": "3.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0649",
+   "summary": "Header injection in firdiff",
+   "aliases": [],
+   "published": "2026-03-23T00:00:00Z",
+   "modified": "2026-03-23T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "firdiff"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.2.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0433",
+   "summary": "Timing side channel in bha-time",
+   "aliases": [],
+   "published": "2026-07-20T00:00:00Z",
+   "modified": "2026-07-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-time"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.6.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0458",
+   "summary": "Out-of-bounds read in bha-time",
+   "aliases": [],
+   "published": "2026-02-25T00:00:00Z",
+   "modified": "2026-02-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-time"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.7.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0517",
+   "summary": "Timing side channel in ira-pdf",
+   "aliases": [],
+   "published": "2026-02-20T00:00:00Z",
+   "modified": "2026-02-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.5.1"
+        },
+        {
+         "fixed": "2.5.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0701",
+   "summary": "Server-side request forgery in libnarpdf",
+   "aliases": [],
+   "published": "2026-11-14T00:00:00Z",
+   "modified": "2026-11-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libnarpdf"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "6.15.1-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0304",
+   "summary": "Agent forwarding code execution in lumssh-client",
+   "aliases": [],
+   "published": "2026-11-09T00:00:00Z",
+   "modified": "2026-11-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "lumssh-client"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "1:8.0p1-1"
+        },
+        {
+         "fixed": "1:8.4p1-6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0557",
+   "summary": "Use after free in belqueue",
+   "aliases": [],
+   "published": "2026-04-20T00:00:00Z",
+   "modified": "2026-04-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "belqueue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.12.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0743",
+   "summary": "XML external entity expansion in dap-glob",
+   "aliases": [],
+   "published": "2026-03-23T00:00:00Z",
+   "modified": "2026-03-23T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "dap-glob"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.19.10-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0738",
+   "summary": "XML external entity expansion in hal-i18n",
+   "aliases": [],
+   "published": "2026-11-07T00:00:00Z",
+   "modified": "2026-11-07T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "hal-i18n"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "4.1.7-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0493",
+   "summary": "Command injection in yam-path",
+   "aliases": [],
+   "published": "2026-02-18T00:00:00Z",
+   "modified": "2026-02-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.1.5"
+        },
+        {
+         "fixed": "0.3.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0408",
+   "summary": "Improper certificate validation in jum-gzip",
+   "aliases": [],
+   "published": "2026-08-19T00:00:00Z",
+   "modified": "2026-08-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "jum-gzip"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.7.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0582",
+   "summary": "Use after free in dapparse",
+   "aliases": [],
+   "published": "2026-04-06T00:00:00Z",
+   "modified": "2026-04-06T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dapparse"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.2.6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0669",
+   "summary": "XML external entity expansion in libnarpdf",
+   "aliases": [
+    "SEC-2026-107"
+   ],
+   "published": "2026-05-24T00:00:00Z",
+   "modified": "2026-05-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libnarpdf"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "6.14.5-2"
+        },
+        {
+         "fixed": "6.15.1-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0673",
+   "summary": "Unsafe deserialisation in ira-i18n",
+   "aliases": [],
+   "published": "2026-08-16T00:00:00Z",
+   "modified": "2026-08-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "ira-i18n"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.12.10-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0572",
+   "summary": "Timing side channel in tal-retry",
+   "aliases": [],
+   "published": "2026-01-26T00:00:00Z",
+   "modified": "2026-01-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "tal-retry"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.10.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0589",
+   "summary": "Use after free in vel-zip",
+   "aliases": [],
+   "published": "2026-07-19T00:00:00Z",
+   "modified": "2026-07-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vel-zip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0712",
+   "summary": "Use after free in jum-json",
+   "aliases": [],
+   "published": "2026-10-26T00:00:00Z",
+   "modified": "2026-10-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "jum-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.2.0-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0665",
+   "summary": "Timing side channel in bel-json",
+   "aliases": [],
+   "published": "2026-11-04T00:00:00Z",
+   "modified": "2026-10-02T00:00:00Z",
+   "withdrawn": "2026-10-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "bel-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0434",
+   "summary": "Open redirect in cor-tmpl",
+   "aliases": [],
+   "published": "2026-09-11T00:00:00Z",
+   "modified": "2026-09-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "cor-tmpl"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.0.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0207",
+   "summary": "Crash on malformed CSV in kel-dataframe 4.0 pre-releases",
+   "aliases": [],
+   "published": "2026-04-03T00:00:00Z",
+   "modified": "2026-04-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "kel-dataframe"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "4.0a1"
+        },
+        {
+         "fixed": "4.0.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0404",
+   "summary": "Timing side channel in ira-crypt",
+   "aliases": [],
+   "published": "2026-04-14T00:00:00Z",
+   "modified": "2026-04-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-crypt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "3.2.6"
+        },
+        {
+         "fixed": "4.0.0-beta.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0635",
+   "summary": "Path traversal in halparse",
+   "aliases": [],
+   "published": "2026-03-08T00:00:00Z",
+   "modified": "2026-03-08T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "halparse"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.9.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0627",
+   "summary": "Out-of-bounds read in tal-retry",
+   "aliases": [],
+   "published": "2026-01-03T00:00:00Z",
+   "modified": "2026-01-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "tal-retry"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "2.7.1"
+        },
+        {
+         "fixed": "2.8"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0629",
+   "summary": "Server-side request forgery in gollog",
+   "aliases": [],
+   "published": "2026-08-14T00:00:00Z",
+   "modified": "2026-08-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "gollog"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.8.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0573",
+   "summary": "Out-of-bounds read in abo-md",
+   "aliases": [],
+   "published": "2026-04-09T00:00:00Z",
+   "modified": "2026-04-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "abo-md"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "3.2.3"
+        },
+        {
+         "fixed": "3.2.6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0623",
+   "summary": "Header injection in rav-mime",
+   "aliases": [],
+   "published": "2026-07-09T00:00:00Z",
+   "modified": "2026-07-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "rav-mime"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "1.4.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0570",
+   "summary": "Open redirect in vel-zip",
+   "aliases": [],
+   "published": "2026-03-20T00:00:00Z",
+   "modified": "2026-03-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vel-zip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0480",
+   "summary": "Signature bypass in ira-md",
+   "aliases": [],
+   "published": "2026-03-25T00:00:00Z",
+   "modified": "2026-03-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "ira-md"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0662",
+   "summary": "Prototype pollution in jum-json",
+   "aliases": [],
+   "published": "2026-07-06T00:00:00Z",
+   "modified": "2026-07-06T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "jum-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.2.2-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0753",
+   "summary": "Integer overflow in hal-event",
+   "aliases": [
+    "SEC-2026-112"
+   ],
+   "published": "2026-09-14T00:00:00Z",
+   "modified": "2026-09-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "hal-event"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0451",
+   "summary": "Command injection in tal-log",
+   "aliases": [],
+   "published": "2026-08-18T00:00:00Z",
+   "modified": "2026-09-12T00:00:00Z",
+   "withdrawn": "2026-09-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tal-log"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.7.0"
+        },
+        {
+         "fixed": "1.2.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0522",
+   "summary": "Regular expression denial of service in eko-diff",
+   "aliases": [],
+   "published": "2026-03-18T00:00:00Z",
+   "modified": "2026-03-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "eko-diff"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0464",
+   "summary": "Signature bypass in bel-csv",
+   "aliases": [],
+   "published": "2026-05-09T00:00:00Z",
+   "modified": "2026-05-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bel-csv"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.6.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0641",
+   "summary": "Use after free in daplog",
+   "aliases": [],
+   "published": "2026-08-24T00:00:00Z",
+   "modified": "2026-08-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "daplog"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.10.1.post1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0645",
+   "summary": "Server-side request forgery in firjson",
+   "aliases": [],
+   "published": "2026-08-15T00:00:00Z",
+   "modified": "2026-08-15T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "firjson"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "2.12.0"
+        },
+        {
+         "fixed": "2.12.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0440",
+   "summary": "Out-of-bounds read in gol-queue",
+   "aliases": [],
+   "published": "2026-02-09T00:00:00Z",
+   "modified": "2026-02-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "gol-queue"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "2.2.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0533",
+   "summary": "Use after free in bha-pdf",
+   "aliases": [],
+   "published": "2026-09-07T00:00:00Z",
+   "modified": "2026-09-07T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-pdf"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "4.0.0"
+        },
+        {
+         "fixed": "4.1.0-rc.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0119",
+   "summary": "Zip slip in zor-zip extract",
+   "aliases": [],
+   "published": "2026-09-28T00:00:00Z",
+   "modified": "2026-09-28T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "zor-zip"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.0.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0201",
+   "summary": "Information leak in rin-socket-utils error pages",
+   "aliases": [],
+   "published": "2026-07-26T00:00:00Z",
+   "modified": "2026-07-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "rin-socket-utils"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "1.0"
+        },
+        {
+         "last_affected": "1.4.post1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0503",
+   "summary": "XML external entity expansion in yam-path",
+   "aliases": [],
+   "published": "2026-11-20T00:00:00Z",
+   "modified": "2026-11-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.1.5"
+        },
+        {
+         "fixed": "0.1.6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0412",
+   "summary": "Out-of-bounds read in bha-path",
+   "aliases": [],
+   "published": "2026-11-27T00:00:00Z",
+   "modified": "2026-11-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "3.6.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0114",
+   "summary": "Out-of-bounds write in nim-img TIFF decoder",
+   "aliases": [],
+   "published": "2026-01-24T00:00:00Z",
+   "modified": "2026-01-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "nim-img"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.0.6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0542",
+   "summary": "XML external entity expansion in bel-csv",
+   "aliases": [],
+   "published": "2026-08-07T00:00:00Z",
+   "modified": "2026-08-07T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bel-csv"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.6.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0204",
+   "summary": "Remote code execution in mel-xml XSLT handling",
+   "aliases": [],
+   "published": "2026-09-25T00:00:00Z",
+   "modified": "2026-09-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "mel-xml"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.12.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0305",
+   "summary": "Privilege escalation in dexutils setuid helper",
+   "aliases": [],
+   "published": "2026-01-20T00:00:00Z",
+   "modified": "2026-01-20T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "dexutils"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.9-3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0549",
+   "summary": "Cross-site scripting in yam-path",
+   "aliases": [],
+   "published": "2026-01-07T00:00:00Z",
+   "modified": "2026-01-07T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.8"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0303",
+   "summary": "Heap overflow in libpolsql client protocol parser",
+   "aliases": [],
+   "published": "2026-03-02T00:00:00Z",
+   "modified": "2026-03-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libpolsql"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.2.13-2+deb12u2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0784",
+   "summary": "Timing side channel in libsimevent",
+   "aliases": [],
+   "published": "2026-08-18T00:00:00Z",
+   "modified": "2026-08-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libsimevent"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "8.5.1-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0530",
+   "summary": "Cross-site scripting in osh-cors",
+   "aliases": [],
+   "published": "2026-07-01T00:00:00Z",
+   "modified": "2026-07-01T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "osh-cors"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0681",
+   "summary": "Signature bypass in ira-i18n",
+   "aliases": [],
+   "published": "2026-04-25T00:00:00Z",
+   "modified": "2026-04-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "ira-i18n"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "8.12.9-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0768",
+   "summary": "Unsafe deserialisation in libvelretry",
+   "aliases": [],
+   "published": "2026-10-17T00:00:00Z",
+   "modified": "2026-10-17T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libvelretry"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "1.22.2-1"
+        },
+        {
+         "fixed": "1.23.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0418",
+   "summary": "Prototype pollution in nar-auth",
+   "aliases": [],
+   "published": "2026-05-27T00:00:00Z",
+   "modified": "2026-05-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "nar-auth"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.2.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0535",
+   "summary": "Use after free in gol-json",
+   "aliases": [],
+   "published": "2026-07-12T00:00:00Z",
+   "modified": "2026-07-12T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "gol-json"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "3.6.0"
+        },
+        {
+         "fixed": "3.6.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0719",
+   "summary": "Prototype pollution in pal-uuid",
+   "aliases": [],
+   "published": "2026-08-26T00:00:00Z",
+   "modified": "2026-08-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "pal-uuid"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.25.1-1"
+        },
+        {
+         "fixed": "5.27.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0615",
+   "summary": "Signature bypass in belqueue",
+   "aliases": [],
+   "published": "2026-11-11T00:00:00Z",
+   "modified": "2026-11-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "belqueue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.10.1"
+        },
+        {
+         "fixed": "0.13.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0110",
+   "summary": "XML external entity expansion in fen-xml",
+   "aliases": [],
+   "published": "2026-04-16T00:00:00Z",
+   "modified": "2026-04-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "fen-xml"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.9.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0677",
+   "summary": "Path traversal in libgolsms",
+   "aliases": [],
+   "published": "2026-03-09T00:00:00Z",
+   "modified": "2026-03-09T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libgolsms"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "1.11.6-2"
+        },
+        {
+         "fixed": "1.11.6-4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0448",
+   "summary": "Improper certificate validation in yam-form",
+   "aliases": [],
+   "published": "2026-09-27T00:00:00Z",
+   "modified": "2026-09-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-form"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.1.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0429",
+   "summary": "Prototype pollution in cor-tmpl",
+   "aliases": [],
+   "published": "2026-08-14T00:00:00Z",
+   "modified": "2026-08-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "cor-tmpl"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.6.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0613",
+   "summary": "Header injection in belqueue",
+   "aliases": [],
+   "published": "2026-11-22T00:00:00Z",
+   "modified": "2026-11-22T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "belqueue"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.10.1"
+        },
+        {
+         "fixed": "0.11.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0708",
+   "summary": "Timing side channel in liblaluuid",
+   "aliases": [],
+   "published": "2026-05-03T00:00:00Z",
+   "modified": "2026-05-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "liblaluuid"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.13.3-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0519",
+   "summary": "Improper certificate validation in jum-cors",
+   "aliases": [],
+   "published": "2026-03-02T00:00:00Z",
+   "modified": "2026-03-02T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "jum-cors"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.2.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0539",
+   "summary": "Header injection in tal-log",
+   "aliases": [],
+   "published": "2026-07-05T00:00:00Z",
+   "modified": "2026-07-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tal-log"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.7.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0568",
+   "summary": "XML external entity expansion in nargzip",
+   "aliases": [],
+   "published": "2026-01-24T00:00:00Z",
+   "modified": "2026-09-19T00:00:00Z",
+   "withdrawn": "2026-09-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "nargzip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0594",
+   "summary": "Cross-site scripting in dap-md",
+   "aliases": [],
+   "published": "2026-04-25T00:00:00Z",
+   "modified": "2026-04-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dap-md"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0.3.0"
+        },
+        {
+         "fixed": "0.7.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0755",
+   "summary": "Header injection in libiraqr",
+   "aliases": [],
+   "published": "2026-04-18T00:00:00Z",
+   "modified": "2026-04-18T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libiraqr"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.5.6-2"
+        },
+        {
+         "fixed": "5.5.7-2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0571",
+   "summary": "Prototype pollution in simdiff",
+   "aliases": [],
+   "published": "2026-04-19T00:00:00Z",
+   "modified": "2026-04-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "simdiff"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.14"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0715",
+   "summary": "Timing side channel in bel-auth",
+   "aliases": [],
+   "published": "2026-03-25T00:00:00Z",
+   "modified": "2026-10-24T00:00:00Z",
+   "withdrawn": "2026-10-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "bel-auth"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0109",
+   "summary": "Sanitiser bypass with nested SVG in lum-sanitize",
+   "aliases": [],
+   "published": "2026-02-06T00:00:00Z",
+   "modified": "2026-02-06T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "lum-sanitize"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.5.0-beta.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0202",
+   "summary": "Weak padding check in vash-crypt",
+   "aliases": [],
+   "published": "2026-11-24T00:00:00Z",
+   "modified": "2026-11-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vash-crypt"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.0.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0118",
+   "summary": "Message spoofing in sab-socket",
+   "aliases": [],
+   "published": "2026-02-24T00:00:00Z",
+   "modified": "2026-02-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "sab-socket"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "6.0.0"
+        },
+        {
+         "fixed": "6.2.3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0574",
+   "summary": "Unsafe deserialisation in nargzip",
+   "aliases": [],
+   "published": "2026-10-05T00:00:00Z",
+   "modified": "2026-10-05T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "nargzip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "2.4.1.post1"
+        },
+        {
+         "last_affected": "2.4.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0707",
+   "summary": "Out-of-bounds read in libekocsv",
+   "aliases": [],
+   "published": "2026-08-26T00:00:00Z",
+   "modified": "2026-08-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libekocsv"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.19.4-1+deb12u1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0728",
+   "summary": "Timing side channel in libdapevent",
+   "aliases": [],
+   "published": "2026-03-26T00:00:00Z",
+   "modified": "2026-03-26T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libdapevent"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "9.11.1-2+deb12u1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0107",
+   "summary": "Path traversal in pol-upload file names",
+   "aliases": [],
+   "published": "2026-10-06T00:00:00Z",
+   "modified": "2026-10-06T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "pol-upload"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.3.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0460",
+   "summary": "Regular expression denial of service in mun-form",
+   "aliases": [],
+   "published": "2026-01-27T00:00:00Z",
+   "modified": "2026-01-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "mun-form"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "4.1.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0414",
+   "summary": "Path traversal in bha-hub",
+   "aliases": [],
+   "published": "2026-09-23T00:00:00Z",
+   "modified": "2026-09-23T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-hub"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "5.0.1"
+        },
+        {
+         "fixed": "6.1.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0786",
+   "summary": "Command injection in libbhamime",
+   "aliases": [],
+   "published": "2026-02-10T00:00:00Z",
+   "modified": "2026-02-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libbhamime"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.30.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0486",
+   "summary": "Cross-site scripting in dap-json",
+   "aliases": [],
+   "published": "2026-10-21T00:00:00Z",
+   "modified": "2026-10-21T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "dap-json"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "3.5.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0467",
+   "summary": "Unsafe deserialisation in yam-path",
+   "aliases": [],
+   "published": "2026-11-14T00:00:00Z",
+   "modified": "2026-08-03T00:00:00Z",
+   "withdrawn": "2026-08-03T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.3.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0765",
+   "summary": "XML external entity expansion in lal-parse",
+   "aliases": [],
+   "published": "2026-07-10T00:00:00Z",
+   "modified": "2026-11-28T00:00:00Z",
+   "withdrawn": "2026-11-28T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "lal-parse"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "5.15.9-2"
+        },
+        {
+         "fixed": "5.15.11-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0105",
+   "summary": "Signature bypass in tup-jwt with crafted key IDs",
+   "aliases": [],
+   "published": "2026-10-08T00:00:00Z",
+   "modified": "2026-10-08T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "tup-jwt"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.8.3"
+        }
+       ]
+      },
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.0.0"
+        },
+        {
+         "fixed": "2.2.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0463",
+   "summary": "Signature bypass in bha-uuid",
+   "aliases": [],
+   "published": "2026-03-19T00:00:00Z",
+   "modified": "2026-08-17T00:00:00Z",
+   "withdrawn": "2026-08-17T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "bha-uuid"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0620",
+   "summary": "Timing side channel in halparse",
+   "aliases": [],
+   "published": "2026-11-16T00:00:00Z",
+   "modified": "2026-11-16T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "halparse"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "4.5.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0674",
+   "summary": "Prototype pollution in kor-event",
+   "aliases": [],
+   "published": "2026-02-24T00:00:00Z",
+   "modified": "2026-02-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "kor-event"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.0.8-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0108",
+   "summary": "Unrestricted file type upload in pol-upload streaming mode",
+   "aliases": [],
+   "published": "2026-09-10T00:00:00Z",
+   "modified": "2026-09-10T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "pol-upload"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "2.3.0"
+        },
+        {
+         "fixed": "2.5.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0758",
+   "summary": "Path traversal in bel-json",
+   "aliases": [],
+   "published": "2026-01-23T00:00:00Z",
+   "modified": "2026-01-23T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "bel-json"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.8.5-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0115",
+   "summary": "Mass assignment in orv-form",
+   "aliases": [
+    "SEC-2026-060"
+   ],
+   "published": "2026-08-13T00:00:00Z",
+   "modified": "2026-08-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "orv-form"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.3.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0113",
+   "summary": "Log injection in kel-log",
+   "aliases": [],
+   "published": "2026-02-25T00:00:00Z",
+   "modified": "2026-02-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "kel-log"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "3.3.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0612",
+   "summary": "Timing side channel in vel-zip",
+   "aliases": [],
+   "published": "2026-09-19T00:00:00Z",
+   "modified": "2026-09-28T00:00:00Z",
+   "withdrawn": "2026-09-28T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "vel-zip"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.1.0"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0302",
+   "summary": "Decompression bomb in libmelz",
+   "aliases": [],
+   "published": "2026-05-13T00:00:00Z",
+   "modified": "2026-05-13T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "libmelz"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "2.6.0-1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0690",
+   "summary": "Open redirect in liboshcookie",
+   "aliases": [],
+   "published": "2026-02-11T00:00:00Z",
+   "modified": "2026-02-11T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "osdeb",
+      "name": "liboshcookie"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "5.26.5-3"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0609",
+   "summary": "Timing side channel in dhohttp",
+   "aliases": [],
+   "published": "2026-04-27T00:00:00Z",
+   "modified": "2026-04-27T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dhohttp"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "1.5.4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0509",
+   "summary": "Header injection in yam-path",
+   "aliases": [],
+   "published": "2026-05-25T00:00:00Z",
+   "modified": "2026-05-25T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "yam-path"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0.1.4"
+        },
+        {
+         "fixed": "0.1.7"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0593",
+   "summary": "Unsafe deserialisation in dapparse",
+   "aliases": [],
+   "published": "2026-11-19T00:00:00Z",
+   "modified": "2026-11-19T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "pyreg",
+      "name": "dapparse"
+     },
+     "ranges": [
+      {
+       "type": "ECOSYSTEM",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.2.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0420",
+   "summary": "Server-side request forgery in nar-auth",
+   "aliases": [],
+   "published": "2026-10-14T00:00:00Z",
+   "modified": "2026-10-14T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "nar-auth"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "fixed": "0.5.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  },
+  {
+   "id": "OPA-2026-0472",
+   "summary": "Cross-site scripting in cor-md",
+   "aliases": [],
+   "published": "2026-08-24T00:00:00Z",
+   "modified": "2026-08-24T00:00:00Z",
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "jsreg",
+      "name": "cor-md"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        },
+        {
+         "last_affected": "3.1.1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ],
+   "database_specific": {
+    "source": "Open Package Advisories (fictional)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:50c83c9a-d2e9-44fd-aee0-e990083bbcc7",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T10:00:00Z",
+    "tools": [
+      {
+        "name": "sbom-export (fictional)",
+        "version": "0.7"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "app:kiosk-firmware",
+      "name": "kiosk-firmware",
+      "version": "2026.11"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "c045",
+      "name": "libbeldiff",
+      "version": "4.5.9-1",
+      "purl": "pkg:osdeb/osbase/libbeldiff@4.5.9-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c001",
+      "name": "libvashtls",
+      "version": "1:2.4.1-3",
+      "purl": "pkg:osdeb/osbase/libvashtls@1%3A2.4.1-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c019",
+      "name": "liblaluuid",
+      "version": "5.13.5-2",
+      "purl": "pkg:osdeb/osbase/liblaluuid@5.13.5-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c061",
+      "name": "libcormime",
+      "version": "2.17.9-4",
+      "purl": "pkg:osdeb/osbase/libcormime@2.17.9-4?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c031",
+      "name": "ira-mail",
+      "version": "3.31.0-2",
+      "purl": "pkg:osdeb/osbase/ira-mail@3.31.0-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c008",
+      "name": "libravfmt",
+      "version": "8.17.0-1",
+      "purl": "pkg:osdeb/osbase/libravfmt@8.17.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c020",
+      "name": "libravcache",
+      "version": "0.21.1-1",
+      "purl": "pkg:osdeb/osbase/libravcache@0.21.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c054",
+      "name": "liboshcookie",
+      "version": "5.27.1-1+deb12u1",
+      "purl": "pkg:osdeb/osbase/liboshcookie@5.27.1-1+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c005",
+      "name": "fenlib-c",
+      "version": "2.31-13+deb11u5",
+      "purl": "pkg:osdeb/osbase/fenlib-c@2.31-13+deb11u5?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c029",
+      "name": "pal-uuid",
+      "version": "5.26.0-1",
+      "purl": "pkg:osdeb/osbase/pal-uuid@5.26.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c060",
+      "name": "libyamgzip",
+      "version": "0.21.0-1",
+      "purl": "pkg:osdeb/osbase/libyamgzip@0.21.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c004",
+      "name": "dexutils",
+      "version": "1.10-1",
+      "purl": "pkg:osdeb/osbase/dexutils@1.10-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c051",
+      "name": "liblalcache",
+      "version": "1.21.0-2+deb12u1",
+      "purl": "pkg:osdeb/osbase/liblalcache@1.21.0-2+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c046",
+      "name": "hal-mime",
+      "version": "5.1.8-3",
+      "purl": "pkg:osdeb/osbase/hal-mime@5.1.8-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c038",
+      "name": "osh-csv",
+      "version": "0.25.2-1",
+      "purl": "pkg:osdeb/osbase/osh-csv@0.25.2-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c010",
+      "name": "lal-queue",
+      "version": "3.27.1-1",
+      "purl": "pkg:osdeb/osbase/lal-queue@3.27.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c064",
+      "name": "libdapevent",
+      "version": "9.11.1-2+deb12u1",
+      "purl": "pkg:osdeb/osbase/libdapevent@9.11.1-2+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c055",
+      "name": "libiramail",
+      "version": "6.1.1-3+deb12u1",
+      "purl": "pkg:osdeb/osbase/libiramail@6.1.1-3+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c057",
+      "name": "jum-json",
+      "version": "8.2.1-1",
+      "purl": "pkg:osdeb/osbase/jum-json@8.2.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c043",
+      "name": "libfirlog",
+      "version": "3.8.4-2",
+      "purl": "pkg:osdeb/osbase/libfirlog@3.8.4-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c013",
+      "name": "libhali18n",
+      "version": "1.21.2-2",
+      "purl": "pkg:osdeb/osbase/libhali18n@1.21.2-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c009",
+      "name": "ula-md",
+      "version": "5.13.0-3",
+      "purl": "pkg:osdeb/osbase/ula-md@5.13.0-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c044",
+      "name": "libnarsms",
+      "version": "5.17.0-1",
+      "purl": "pkg:osdeb/osbase/libnarsms@5.17.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c027",
+      "name": "libvelretry",
+      "version": "1.23.0-1",
+      "purl": "pkg:osdeb/osbase/libvelretry@1.23.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c052",
+      "name": "vel-form",
+      "version": "9.18.1-2",
+      "purl": "pkg:osdeb/osbase/vel-form@9.18.1-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c041",
+      "name": "cha-mail",
+      "version": "7.23.2-1",
+      "purl": "pkg:osdeb/osbase/cha-mail@7.23.2-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c049",
+      "name": "libdaptmpl",
+      "version": "2.22.0-1",
+      "purl": "pkg:osdeb/osbase/libdaptmpl@2.22.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c063",
+      "name": "libbhacrypt",
+      "version": "7.7.1-2",
+      "purl": "pkg:osdeb/osbase/libbhacrypt@7.7.1-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c030",
+      "name": "ira-tmpl",
+      "version": "4.10.12-2",
+      "purl": "pkg:osdeb/osbase/ira-tmpl@4.10.12-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c024",
+      "name": "libdapevent",
+      "version": "9.11.1-2+deb12u1",
+      "purl": "pkg:osdeb/osbase/libdapevent@9.11.1-2+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c032",
+      "name": "kor-event",
+      "version": "0.0.8-1",
+      "purl": "pkg:osdeb/osbase/kor-event@0.0.8-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c026",
+      "name": "libnarpdf",
+      "version": "6.16.0-1",
+      "purl": "pkg:osdeb/osbase/libnarpdf@6.16.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c042",
+      "name": "libpalqueue",
+      "version": "2.31.1-1",
+      "purl": "pkg:osdeb/osbase/libpalqueue@2.31.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c012",
+      "name": "libravcsv",
+      "version": "0.8.9-1",
+      "purl": "pkg:osdeb/osbase/libravcsv@0.8.9-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c022",
+      "name": "libjumhub",
+      "version": "9.31.1-1",
+      "purl": "pkg:osdeb/osbase/libjumhub@9.31.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c053",
+      "name": "tal-socket",
+      "version": "5.21.3-1",
+      "purl": "pkg:osdeb/osbase/tal-socket@5.21.3-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c011",
+      "name": "lal-parse",
+      "version": "5.15.13-1",
+      "purl": "pkg:osdeb/osbase/lal-parse@5.15.13-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c036",
+      "name": "cha-crypt",
+      "version": "8.11.7-3",
+      "purl": "pkg:osdeb/osbase/cha-crypt@8.11.7-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c015",
+      "name": "bel-json",
+      "version": "2.8.6-1",
+      "purl": "pkg:osdeb/osbase/bel-json@2.8.6-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c034",
+      "name": "libtalform",
+      "version": "9.21.7-1",
+      "purl": "pkg:osdeb/osbase/libtalform@9.21.7-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c039",
+      "name": "dho-sms",
+      "version": "0.7.1-2",
+      "purl": "pkg:osdeb/osbase/dho-sms@0.7.1-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c006",
+      "name": "libekocsv",
+      "version": "3.19.4-1+deb12u1",
+      "purl": "pkg:osdeb/osbase/libekocsv@3.19.4-1+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c033",
+      "name": "libchasocket",
+      "version": "5.25.0-3+deb12u1",
+      "purl": "pkg:osdeb/osbase/libchasocket@5.25.0-3+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c062",
+      "name": "eko-queue",
+      "version": "6.18.0-1",
+      "purl": "pkg:osdeb/osbase/eko-queue@6.18.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c018",
+      "name": "liblalcors",
+      "version": "5.5.1-1",
+      "purl": "pkg:osdeb/osbase/liblalcors@5.5.1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c003",
+      "name": "libpolsql",
+      "version": "1.2.13-2+deb12u1",
+      "purl": "pkg:osdeb/osbase/libpolsql@1.2.13-2+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c040",
+      "name": "eko-color",
+      "version": "5.26.2-1",
+      "purl": "pkg:osdeb/osbase/eko-color@5.26.2-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c016",
+      "name": "libfircookie",
+      "version": "2.7.5-6+deb12u1",
+      "purl": "pkg:osdeb/osbase/libfircookie@2.7.5-6+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c021",
+      "name": "libulajson",
+      "version": "9.2.6-1",
+      "purl": "pkg:osdeb/osbase/libulajson@9.2.6-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c023",
+      "name": "rav-pdf",
+      "version": "3.31.0-3",
+      "purl": "pkg:osdeb/osbase/rav-pdf@3.31.0-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c059",
+      "name": "libdhogzip",
+      "version": "1.11.0-2",
+      "purl": "pkg:osdeb/osbase/libdhogzip@1.11.0-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c002",
+      "name": "libmelz",
+      "version": "2.6.0~rc1-1",
+      "purl": "pkg:osdeb/osbase/libmelz@2.6.0~rc1-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c035",
+      "name": "mun-json",
+      "version": "8.23.0-2",
+      "purl": "pkg:osdeb/osbase/mun-json@8.23.0-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c025",
+      "name": "zen-gzip",
+      "version": "3.4.1-4+deb12u1",
+      "purl": "pkg:osdeb/osbase/zen-gzip@3.4.1-4+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c050",
+      "name": "libgolsms",
+      "version": "1.11.6-4+deb12u1",
+      "purl": "pkg:osdeb/osbase/libgolsms@1.11.6-4+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c048",
+      "name": "libbhamime",
+      "version": "0.29.0-1",
+      "purl": "pkg:osdeb/osbase/libbhamime@0.29.0-1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c037",
+      "name": "hal-zip",
+      "version": "5.7.0-2+deb12u1",
+      "purl": "pkg:osdeb/osbase/hal-zip@5.7.0-2+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c017",
+      "name": "libyamjson",
+      "version": "3.20.10-2",
+      "purl": "pkg:osdeb/osbase/libyamjson@3.20.10-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c056",
+      "name": "hal-i18n",
+      "version": "4.1.9-1+deb12u1",
+      "purl": "pkg:osdeb/osbase/hal-i18n@4.1.9-1+deb12u1?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c014",
+      "name": "mun-http",
+      "version": "3.9.2-2",
+      "purl": "pkg:osdeb/osbase/mun-http@3.9.2-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c007",
+      "name": "gol-auth",
+      "version": "7.13.0-3",
+      "purl": "pkg:osdeb/osbase/gol-auth@7.13.0-3?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c058",
+      "name": "rav-glob",
+      "version": "8.2.2-2",
+      "purl": "pkg:osdeb/osbase/rav-glob@8.2.2-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c028",
+      "name": "hal-event",
+      "version": "7.17.12-2",
+      "purl": "pkg:osdeb/osbase/hal-event@7.17.12-2?arch=amd64&distro=bookworm"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c047",
+      "name": "bel-auth",
+      "version": "8.22.1-4",
+      "purl": "pkg:osdeb/osbase/bel-auth@8.22.1-4?arch=amd64&distro=bookworm"
+    }
+  ]
+}

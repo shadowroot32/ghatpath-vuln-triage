@@ -1,0 +1,61 @@
+{
+  "@context": "openvex-style v0.2 (simplified for Torodo)",
+  "@id": "vex:ghatpath:booking-web:2026-11",
+  "author": "Booking platform development partner (fictional)",
+  "timestamp": "2026-11-26T12:00:00Z",
+  "version": 3,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "OPA-2026-0114"
+      },
+      "products": [
+        {
+          "@id": "app:booking-web",
+          "subcomponents": [
+            {
+              "@id": "pkg:jsreg/nim-img@2.0.4"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "booking-web only resizes PNG and JPEG; the TIFF decoder is never called."
+    },
+    {
+      "vulnerability": {
+        "name": "OPA-2026-0116"
+      },
+      "products": [
+        {
+          "@id": "app:booking-web",
+          "subcomponents": [
+            {
+              "@id": "pkg:jsreg/pex-auth@4.1.0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "We think the refresh flow is not used."
+    },
+    {
+      "vulnerability": {
+        "name": "OPA-2026-0118"
+      },
+      "products": [
+        {
+          "@id": "app:booking-web",
+          "subcomponents": [
+            {
+              "@id": "pkg:jsreg/sab-socket@6.2.0"
+            }
+          ]
+        }
+      ],
+      "status": "under_investigation",
+      "impact_statement": "Checking with the seat-map team."
+    }
+  ]
+}

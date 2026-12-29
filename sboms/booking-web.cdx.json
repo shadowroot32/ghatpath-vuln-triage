@@ -1,0 +1,644 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:0a8b1db6-71b3-4dce-a06d-ec1d46a62232",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T10:00:00Z",
+    "tools": [
+      {
+        "name": "sbom-export (fictional)",
+        "version": "0.7"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "app:booking-web",
+      "name": "booking-web",
+      "version": "5.12.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "c013",
+      "name": "sab-socket",
+      "version": "6.2.0",
+      "purl": "pkg:jsreg/sab-socket@6.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c058",
+      "name": "cor-tmpl",
+      "version": "2.0.1",
+      "purl": "pkg:jsreg/cor-tmpl@2.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c028",
+      "name": "bel-csv",
+      "version": "1.1.0",
+      "purl": "pkg:jsreg/bel-csv@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c024",
+      "name": "dho-color",
+      "version": "3.3.11",
+      "purl": "pkg:jsreg/dho-color@3.3.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c042",
+      "name": "fir-pdf",
+      "version": "3.1.2",
+      "purl": "pkg:jsreg/fir-pdf@3.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c047",
+      "name": "sim-socket",
+      "version": "1.2.3",
+      "purl": "pkg:jsreg/sim-socket@1.2.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c048",
+      "name": "pal-pdf",
+      "version": "1.4.0",
+      "purl": "pkg:jsreg/pal-pdf@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c055",
+      "name": "dho-pdf",
+      "version": "3.4.6",
+      "purl": "pkg:jsreg/dho-pdf@3.4.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c029",
+      "name": "ira-md",
+      "version": "0.1.4",
+      "purl": "pkg:jsreg/ira-md@0.1.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c068",
+      "name": "pal-log",
+      "version": "1.5.5",
+      "purl": "pkg:jsreg/pal-log@1.5.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c007",
+      "name": "lum-sanitize",
+      "version": "1.4.2",
+      "purl": "pkg:jsreg/lum-sanitize@1.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c012",
+      "name": "pex-auth",
+      "version": "4.1.0",
+      "purl": "pkg:jsreg/pex-auth@4.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c059",
+      "name": "cor-route",
+      "version": "3.6.1",
+      "purl": "pkg:jsreg/cor-route@3.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c031",
+      "name": "pal-mime",
+      "version": "2.3.5",
+      "purl": "pkg:jsreg/pal-mime@2.3.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c035",
+      "name": "ira-qr",
+      "version": "4.1.0",
+      "purl": "pkg:jsreg/ira-qr@4.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c022",
+      "name": "bha-hub",
+      "version": "6.1.0",
+      "purl": "pkg:jsreg/bha-hub@6.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c032",
+      "name": "nar-diff",
+      "version": "6.2.2",
+      "purl": "pkg:jsreg/nar-diff@6.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c023",
+      "name": "jum-gzip",
+      "version": "2.7.2",
+      "purl": "pkg:jsreg/jum-gzip@2.7.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c085",
+      "name": "fir-event",
+      "version": "0.2.4",
+      "purl": "pkg:jsreg/fir-event@0.2.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c002",
+      "name": "kav-parse",
+      "version": "2.4.0-rc.2",
+      "purl": "pkg:jsreg/kav-parse@2.4.0-rc.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c063",
+      "name": "nar-auth",
+      "version": "0.6.0",
+      "purl": "pkg:jsreg/nar-auth@0.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c003",
+      "name": "mel-fmt",
+      "version": "v1.9.4",
+      "purl": "pkg:jsreg/mel-fmt@v1.9.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c044",
+      "name": "yam-form",
+      "version": "2.0.0",
+      "purl": "pkg:jsreg/yam-form@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c057",
+      "name": "osh-cors",
+      "version": "2.0.7",
+      "purl": "pkg:jsreg/osh-cors@2.0.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c056",
+      "name": "abo-uuid",
+      "version": "1.7.0",
+      "purl": "pkg:jsreg/abo-uuid@1.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c071",
+      "name": "gol-queue",
+      "version": "2.4.0",
+      "purl": "pkg:jsreg/gol-queue@2.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c034",
+      "name": "bel-time",
+      "version": "1.3.5",
+      "purl": "pkg:jsreg/bel-time@1.3.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c017",
+      "name": "tal-form",
+      "version": "1.3.0",
+      "purl": "pkg:jsreg/tal-form@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c021",
+      "name": "gol-parse",
+      "version": "2.3.2",
+      "purl": "pkg:jsreg/gol-parse@2.3.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c040",
+      "name": "dho-fmt",
+      "version": "4.0.5",
+      "purl": "pkg:jsreg/dho-fmt@4.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c083",
+      "name": "cor-md",
+      "version": "3.1.0",
+      "purl": "pkg:jsreg/cor-md@3.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c075",
+      "name": "bha-path",
+      "version": "3.8.0",
+      "purl": "pkg:jsreg/bha-path@3.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c018",
+      "name": "nar-md",
+      "version": "2.0.0",
+      "purl": "pkg:jsreg/nar-md@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c038",
+      "name": "eko-diff",
+      "version": "2.2.0",
+      "purl": "pkg:jsreg/eko-diff@2.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c086",
+      "name": "cha-zip",
+      "version": "1.1.1",
+      "purl": "pkg:jsreg/cha-zip@1.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c008",
+      "name": "jin-queue",
+      "version": "5.0.1",
+      "purl": "pkg:jsreg/jin-queue@5.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c054",
+      "name": "ula-img",
+      "version": "3.0.0",
+      "purl": "pkg:jsreg/ula-img@3.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c084",
+      "name": "cor-json",
+      "version": "1.3.0",
+      "purl": "pkg:jsreg/cor-json@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c020",
+      "name": "tal-fmt",
+      "version": "3.1.0",
+      "purl": "pkg:jsreg/tal-fmt@3.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c076",
+      "name": "eko-tmpl",
+      "version": "2.0.1",
+      "purl": "pkg:jsreg/eko-tmpl@2.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c011",
+      "name": "nim-img",
+      "version": "2.0.4",
+      "purl": "pkg:jsreg/nim-img@2.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c045",
+      "name": "bel-pdf",
+      "version": "1.0.1",
+      "purl": "pkg:jsreg/bel-pdf@1.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c004",
+      "name": "tup-jwt",
+      "version": "1.8.2",
+      "purl": "pkg:jsreg/tup-jwt@1.8.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c036",
+      "name": "zen-mime",
+      "version": "2.2.1",
+      "purl": "pkg:jsreg/zen-mime@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c064",
+      "name": "eko-xml",
+      "version": "2.0.4",
+      "purl": "pkg:jsreg/eko-xml@2.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c050",
+      "name": "bel-cors",
+      "version": "2.0.2",
+      "purl": "pkg:jsreg/bel-cors@2.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c079",
+      "name": "bha-time",
+      "version": "0.6.3",
+      "purl": "pkg:jsreg/bha-time@0.6.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c052",
+      "name": "bel-color",
+      "version": "5.0.3",
+      "purl": "pkg:jsreg/bel-color@5.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c043",
+      "name": "rav-diff",
+      "version": "0.2.0",
+      "purl": "pkg:jsreg/rav-diff@0.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c073",
+      "name": "bel-sms",
+      "version": "3.2.6",
+      "purl": "pkg:jsreg/bel-sms@3.2.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c061",
+      "name": "tal-log",
+      "version": "0.8.0",
+      "purl": "pkg:jsreg/tal-log@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c072",
+      "name": "hal-gzip",
+      "version": "2.1.2",
+      "purl": "pkg:jsreg/hal-gzip@2.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c005",
+      "name": "dex-template",
+      "version": "4.0.3",
+      "purl": "pkg:jsreg/dex-template@4.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c025",
+      "name": "yam-md",
+      "version": "2.3.0",
+      "purl": "pkg:jsreg/yam-md@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c009",
+      "name": "kel-log",
+      "version": "3.3.0",
+      "purl": "pkg:jsreg/kel-log@3.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c010",
+      "name": "pol-cache",
+      "purl": "pkg:jsreg/pol-cache"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c078",
+      "name": "nar-cookie",
+      "version": "1.11.3",
+      "purl": "pkg:jsreg/nar-cookie@1.11.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c067",
+      "name": "rav-qr",
+      "version": "0.6.2",
+      "purl": "pkg:jsreg/rav-qr@0.6.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c049",
+      "name": "vel-pdf",
+      "version": "4.1.2",
+      "purl": "pkg:jsreg/vel-pdf@4.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c051",
+      "name": "rav-auth",
+      "version": "1.3.3",
+      "purl": "pkg:jsreg/rav-auth@1.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c900",
+      "group": "@ghatpath",
+      "name": "booking-ui-kit",
+      "version": "1.4.0",
+      "purl": "pkg:jsreg/%40ghatpath/booking-ui-kit@1.4.0",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "c014",
+          "name": "fen-xml",
+          "version": "0.9.1",
+          "purl": "pkg:jsreg/fen-xml@0.9.1"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c015",
+          "name": "tup-jwt",
+          "version": "2.2.0",
+          "purl": "pkg:jsreg/tup-jwt@2.2.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c016",
+          "name": "kel-log",
+          "version": "3.3.0",
+          "purl": "pkg:jsreg/kel-log@3.3.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c046",
+          "name": "bha-cors",
+          "version": "2.2.5",
+          "purl": "pkg:jsreg/bha-cors@2.2.5"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c062",
+          "name": "ula-pdf",
+          "version": "6.0.1",
+          "purl": "pkg:jsreg/ula-pdf@6.0.1"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c065",
+          "name": "ira-retry",
+          "version": "1.7.1",
+          "purl": "pkg:jsreg/ira-retry@1.7.1"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c069",
+          "name": "bha-pdf",
+          "version": "4.0.1",
+          "purl": "pkg:jsreg/bha-pdf@4.0.1"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c082",
+          "name": "dap-http",
+          "version": "1.6.0",
+          "purl": "pkg:jsreg/dap-http@1.6.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "c066",
+      "name": "vel-xml",
+      "version": "0.4.0",
+      "purl": "pkg:jsreg/vel-xml@0.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c901",
+      "group": "@ghatpath",
+      "name": "seat-map",
+      "version": "0.8.2",
+      "purl": "pkg:jsreg/%40ghatpath/seat-map@0.8.2",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "c019",
+          "name": "mun-queue",
+          "version": "3.7.0",
+          "purl": "pkg:jsreg/mun-queue@3.7.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c026",
+          "name": "yam-http",
+          "version": "4.0.2",
+          "purl": "pkg:jsreg/yam-http@4.0.2"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c060",
+          "name": "ula-cookie",
+          "version": "3.1.0",
+          "purl": "pkg:jsreg/ula-cookie@3.1.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c070",
+          "name": "eko-mail",
+          "version": "2.8.0",
+          "purl": "pkg:jsreg/eko-mail@2.8.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c077",
+          "name": "gol-json",
+          "version": "3.6.3",
+          "purl": "pkg:jsreg/gol-json@3.6.3"
+        },
+        {
+          "type": "library",
+          "bom-ref": "c080",
+          "name": "jum-path",
+          "version": "4.1.0",
+          "purl": "pkg:jsreg/jum-path@4.1.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "c001",
+      "name": "zor-route",
+      "version": "3.0.0-beta.10",
+      "purl": "pkg:jsreg/zor-route@3.0.0-beta.10"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c081",
+      "name": "eko-i18n",
+      "version": "3.1.2",
+      "purl": "pkg:jsreg/eko-i18n@3.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c039",
+      "name": "ira-crypt",
+      "version": "3.2.6",
+      "purl": "pkg:jsreg/ira-crypt@3.2.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c006",
+      "name": "pol-upload",
+      "version": "2.2.0",
+      "purl": "pkg:jsreg/pol-upload@2.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c030",
+      "name": "yam-diff",
+      "version": "1.6.1",
+      "purl": "pkg:jsreg/yam-diff@1.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c053",
+      "name": "lal-retry",
+      "version": "1.6.3",
+      "purl": "pkg:jsreg/lal-retry@1.6.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c027",
+      "name": "jum-cors",
+      "version": "1.2.1",
+      "purl": "pkg:jsreg/jum-cors@1.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c041",
+      "name": "dap-json",
+      "version": "3.5.3",
+      "purl": "pkg:jsreg/dap-json@3.5.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c074",
+      "name": "yam-orm",
+      "version": "1.6.0",
+      "purl": "pkg:jsreg/yam-orm@1.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c033",
+      "name": "bha-crypt",
+      "version": "0.3.6",
+      "purl": "pkg:jsreg/bha-crypt@0.3.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c037",
+      "name": "mun-form",
+      "version": "4.1.0",
+      "purl": "pkg:jsreg/mun-form@4.1.0"
+    }
+  ]
+}

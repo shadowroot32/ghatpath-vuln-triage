@@ -1,0 +1,352 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:3de13505-96e7-40a2-ae7e-453c01fd56bc",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T10:00:00Z",
+    "tools": [
+      {
+        "name": "sbom-export (fictional)",
+        "version": "0.7"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "app:booking-api",
+      "name": "booking-api",
+      "version": "3.8.2"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "c001",
+      "name": "Rin_Socket.Utils",
+      "version": "1.4.post2",
+      "purl": "pkg:pyreg/Rin_Socket.Utils@1.4.post2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c046",
+      "name": "jum-route",
+      "version": "3.13.2",
+      "purl": "pkg:pyreg/jum-route@3.13.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c034",
+      "name": "vel-glob",
+      "version": "4.5.5",
+      "purl": "pkg:pyreg/vel-glob@4.5.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c040",
+      "name": "simdiff",
+      "version": "0.13.3",
+      "purl": "pkg:pyreg/simdiff@0.13.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c028",
+      "name": "Abo_Md",
+      "version": "3.2.8",
+      "purl": "pkg:pyreg/Abo_Md@3.2.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c020",
+      "name": "yam-gzip",
+      "version": "4.11",
+      "purl": "pkg:pyreg/yam-gzip@4.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c030",
+      "name": "yam-cors",
+      "version": "4.7",
+      "purl": "pkg:pyreg/yam-cors@4.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c026",
+      "name": "munyaml",
+      "version": "1.12",
+      "purl": "pkg:pyreg/munyaml@1.12"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c014",
+      "name": "abo-sms",
+      "version": "3.4.1",
+      "purl": "pkg:pyreg/abo-sms@3.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c025",
+      "name": "daphttp",
+      "version": "4.14.0",
+      "purl": "pkg:pyreg/daphttp@4.14.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c006",
+      "name": "sab-json",
+      "version": "1.2.0",
+      "purl": "pkg:pyreg/sab-json@1.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c044",
+      "name": "eko-uuid",
+      "version": "0.10.1",
+      "purl": "pkg:pyreg/eko-uuid@0.10.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c043",
+      "name": "halparse",
+      "version": "4.6.1",
+      "purl": "pkg:pyreg/halparse@4.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c003",
+      "name": "kav-pdf",
+      "version": "3.1rc1",
+      "purl": "pkg:pyreg/kav-pdf@3.1rc1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c027",
+      "name": "sim-mail",
+      "version": "0.2.1",
+      "purl": "pkg:pyreg/sim-mail@0.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c009",
+      "name": "nargzip",
+      "version": "2.5.0",
+      "purl": "pkg:pyreg/nargzip@2.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c021",
+      "name": "ekomime",
+      "version": "4.15.1",
+      "purl": "pkg:pyreg/ekomime@4.15.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c024",
+      "name": "bha-json",
+      "version": "4.11.3",
+      "purl": "pkg:pyreg/bha-json@4.11.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c022",
+      "name": "muncrypt",
+      "version": "3.13.1",
+      "purl": "pkg:pyreg/muncrypt@3.13.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c011",
+      "name": "goltime",
+      "version": "2.9.1",
+      "purl": "pkg:pyreg/goltime@2.9.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c004",
+      "name": "vash-yaml",
+      "version": "5.1",
+      "purl": "pkg:pyreg/vash-yaml@5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c032",
+      "name": "firzip",
+      "version": "2.3.3",
+      "purl": "pkg:pyreg/firzip@2.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c002",
+      "name": "vash-crypt",
+      "version": "2.0",
+      "purl": "pkg:pyreg/vash-crypt@2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c037",
+      "name": "dholog",
+      "version": "4.11",
+      "purl": "pkg:pyreg/dholog@4.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c045",
+      "name": "Dapparse",
+      "version": "0.2.5",
+      "purl": "pkg:pyreg/Dapparse@0.2.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c017",
+      "name": "jumcrypt",
+      "version": "1.12.5",
+      "purl": "pkg:pyreg/jumcrypt@1.12.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c007",
+      "name": "gol-xml",
+      "version": "0.3.1",
+      "purl": "pkg:pyreg/gol-xml@0.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c042",
+      "name": "rav-mime",
+      "version": "1.4rc1",
+      "purl": "pkg:pyreg/rav-mime@1.4rc1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c031",
+      "name": "firdiff",
+      "version": "2.3.0",
+      "purl": "pkg:pyreg/firdiff@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c039",
+      "name": "dhoretry",
+      "version": "0.12.post1",
+      "purl": "pkg:pyreg/dhoretry@0.12.post1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c036",
+      "name": "bel-crypt",
+      "version": "4.6.0",
+      "purl": "pkg:pyreg/bel-crypt@4.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c038",
+      "name": "Simparse",
+      "version": "4.9.0",
+      "purl": "pkg:pyreg/Simparse@4.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c047",
+      "name": "abo-sms",
+      "version": "3.4.1",
+      "purl": "pkg:pyreg/abo-sms@3.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c010",
+      "name": "dap-md",
+      "version": "0.2.1",
+      "purl": "pkg:pyreg/dap-md@0.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c019",
+      "name": "belglob",
+      "version": "1.13.1",
+      "purl": "pkg:pyreg/belglob@1.13.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c035",
+      "name": "Tal_Sms",
+      "version": "4.12.4",
+      "purl": "pkg:pyreg/Tal_Sms@4.12.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c008",
+      "name": "Ravevent",
+      "version": "3.7.0",
+      "purl": "pkg:pyreg/Ravevent@3.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c018",
+      "name": "ekotmpl",
+      "version": "3.6.0",
+      "purl": "pkg:pyreg/ekotmpl@3.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c023",
+      "name": "dhohttp",
+      "version": "1.5.1",
+      "purl": "pkg:pyreg/dhohttp@1.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c041",
+      "name": "abomail",
+      "version": "4.6.2",
+      "purl": "pkg:pyreg/abomail@4.6.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c005",
+      "name": "kel-dataframe",
+      "version": "4.0.dev3",
+      "purl": "pkg:pyreg/kel-dataframe@4.0.dev3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c013",
+      "name": "daplog",
+      "version": "0.10",
+      "purl": "pkg:pyreg/daplog@0.10"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c012",
+      "name": "pal-path",
+      "version": "3.5.0",
+      "purl": "pkg:pyreg/pal-path@3.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c033",
+      "name": "halcsv",
+      "version": "1.6.4",
+      "purl": "pkg:pyreg/halcsv@1.6.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c015",
+      "name": "dap-pdf",
+      "version": "1.9.0",
+      "purl": "pkg:pyreg/dap-pdf@1.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c016",
+      "name": "bha-http",
+      "version": "3.3.2",
+      "purl": "pkg:pyreg/bha-http@3.3.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "c029",
+      "name": "nar-mail",
+      "version": "1.6.1",
+      "purl": "pkg:pyreg/nar-mail@1.6.1"
+    }
+  ]
+}
