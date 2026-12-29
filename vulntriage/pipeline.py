@@ -494,19 +494,19 @@ def run(kit: Path, out: Path) -> dict:
             "major_upgrade": major_str,
         })
 
-    # 6. Tulis 4 file output di out/
+    # 6. Tulis 4 file output di out/ dengan LF konsisten agar CI tidak diff
     with open(out / "findings.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FINDINGS_COLUMNS)
+        w = csv.DictWriter(f, fieldnames=FINDINGS_COLUMNS, lineterminator="\n")
         w.writeheader()
         w.writerows(findings)
 
     with open(out / "tickets_to_close.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=CLOSE_COLUMNS)
+        w = csv.DictWriter(f, fieldnames=CLOSE_COLUMNS, lineterminator="\n")
         w.writeheader()
         w.writerows(tickets_to_close)
 
     with open(out / "upgrade_plan.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=UPGRADE_COLUMNS)
+        w = csv.DictWriter(f, fieldnames=UPGRADE_COLUMNS, lineterminator="\n")
         w.writeheader()
         w.writerows(upgrade_rows)
 
@@ -538,5 +538,6 @@ def run(kit: Path, out: Path) -> dict:
         "tickets_to_close": len(tickets_to_close),
         "by_app": by_app,
     }
-    (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    with open(out / "summary.json", "w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(summary, indent=2) + "\n")
     return summary
