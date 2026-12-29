@@ -4,7 +4,7 @@ Automated offline SBOM vulnerability triage tool for **Task 4 (Capstone)**, buil
 
 ## GitHub Actions CI
 
-* **Latest green workflow run:** `https://github.com/<YOUR-USERNAME>/ghatpath-vuln-triage/actions` *(update this URL with the direct link to your green Actions run after pushing)*
+* **Latest green workflow run:** `https://github.com/shadowroot32/ghatpath-vuln-triage/actions/runs/52465112422` *(update this URL with the direct link to your green Actions run after pushing)*
 
 ## How to Run
 
